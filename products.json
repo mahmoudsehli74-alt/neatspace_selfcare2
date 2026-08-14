@@ -1,0 +1,54 @@
+[
+  {
+    "id": "care-201",
+    "title": "Natural Rose Quartz Facial Roller & Gua Sha Set",
+    "niche": "NeatSpace Selfcare",
+    "category": "Skincare Tools",
+    "price": "$14.99",
+    "rating": "4.9",
+    "reviews_count": 420,
+    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/example_care",
+    "description": "Elevate your daily skincare routine. Promotes lymphatic drainage, reduces facial tension, and enhances skin elasticity with 100% natural rose quartz. Chill the stones, glide outward from the heart of the face, and finish along the jaw and décolletage for a lifted, rested look.",
+    "is_featured": true
+  },
+  {
+    "id": "care-202",
+    "title": "Sage Acupressure Mat & Neck Pillow Ritual Set",
+    "niche": "NeatSpace Selfcare",
+    "category": "Massage & Relief",
+    "price": "$22.50",
+    "rating": "4.7",
+    "reviews_count": 1863,
+    "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/neat_acupressure",
+    "description": "A full-body reset in ten quiet minutes. Thousands of acupressure points invite circulation, ease tight shoulders, and settle a restless nervous system. Use before sleep or after long desk days — the matching neck pillow holds the cervical curve so you can actually let go.",
+    "is_featured": false
+  },
+  {
+    "id": "care-203",
+    "title": "Beechwood Dry Body Brush — Natural Boar Bristle",
+    "niche": "NeatSpace Selfcare",
+    "category": "Home Spa & Body Care",
+    "price": "$9.89",
+    "rating": "4.8",
+    "reviews_count": 974,
+    "image": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=800&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/neat_bodybrush",
+    "description": "Awaken circulation before the shower. Long-handled beechwood and firm natural bristles buff away dullness, support lymphatic movement toward the heart, and leave skin primed for oil or lotion. A two-minute ritual that makes the rest of the day feel considered.",
+    "is_featured": true
+  },
+  {
+    "id": "care-204",
+    "title": "Soft-Mist Ceramic Ultrasonic Aroma Diffuser",
+    "niche": "NeatSpace Selfcare",
+    "category": "Relaxation Accents",
+    "price": "$18.40",
+    "rating": "4.8",
+    "reviews_count": 612,
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/neat_diffuser",
+    "description": "Turn any room into a quieter spa. Ultrasonic mist lifts essential oils without heat, a whisper-quiet motor keeps evenings still, and the warm ceramic vessel looks at home on a nightstand. Add three drops of something resinous or green and dim the rest of the house.",
+    "is_featured": false
+  }
+]

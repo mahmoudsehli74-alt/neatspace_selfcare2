@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#2f4a3b" />
+  <meta name="description" content="NeatSpace Selfcare — a quiet edit of jade rollers, gua sha, acupressure mats, body brushes, and home-spa tools. Nurture your body, elevate your routine." />
+  <meta name="author" content="NeatSpace Selfcare" />
+  <meta name="robots" content="index,follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="NeatSpace Selfcare" />
+  <meta property="og:title" content="NeatSpace Selfcare — Nurture Your Body, Elevate Your Routine" />
+  <meta property="og:description" content="Curated facial tools, body rituals, and home-spa pieces for people who treat selfcare as a practice." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NeatSpace Selfcare — Nurture Your Body, Elevate Your Routine" />
+  <meta name="twitter:description" content="A serene edit of personal-care tools, chosen for lymphatic flow, quiet evenings, and skin that looks rested." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=80" />
+  <meta name="pinterest-rich-pin" content="true" />
+
+  <title>NeatSpace Selfcare — Nurture Your Body, Elevate Your Routine</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232f4a3b'/%3E%3Cpath d='M16 6c.4 5.2-2.4 8.6-7.2 10.2 4.2.6 6.6 3.2 7.2 8.8.6-5.6 3-8.2 7.2-8.8C18.4 14.6 15.6 11.2 16 6Z' fill='%23e8dfd0'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Outfit', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            linen: {
+              50: '#fbf8f3',
+              100: '#f4efe6',
+              200: '#e8dfd0',
+              300: '#d4c6b0',
+            },
+            sage: {
+              50: '#f3f7f4',
+              100: '#e1ebe4',
+              200: '#c5d6cb',
+              300: '#9bb8a4',
+              400: '#6d9379',
+              500: '#4f755c',
+              600: '#3d5d49',
+              700: '#2f4a3b',
+              800: '#273c31',
+              900: '#1c2c24',
+            },
+          },
+          boxShadow: {
+            card: '0 14px 40px -22px rgba(39, 60, 49, 0.28)',
+            lift: '0 28px 60px -28px rgba(39, 60, 49, 0.38)',
+            glow: '0 0 0 4px rgba(79, 117, 92, 0.18)',
+          },
+          maxWidth: {
+            frame: '76rem',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --linen: #f7f4ef;
+      --ink: #213229;
+      --sage: #2f4a3b;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      color: var(--ink);
+      background-color: var(--linen);
+      background-image:
+        radial-gradient(ellipse 90% 55% at 100% -10%, rgba(79, 117, 92, 0.14), transparent 55%),
+        radial-gradient(ellipse 50% 40% at -10% 18%, rgba(61, 93, 73, 0.07), transparent 50%),
+        radial-gradient(ellipse 40% 30% at 70% 120%, rgba(200, 176, 140, 0.18), transparent 50%);
+    }
+
+    ::selection {
+      background: #c5d6cb;
+      color: #1c2c24;
+    }
+
+    .grain {
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      opacity: 0.045;
+      mix-blend-mode: multiply;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    .header-glass {
+      background: rgba(251, 248, 243, 0.78);
+      backdrop-filter: blur(18px) saturate(1.2);
+      -webkit-backdrop-filter: blur(18px) saturate(1.2);
+    }
+
+    .header-glass.is-scrolled {
+      background: rgba(251, 248, 243, 0.92);
+      box-shadow: 0 10px 30px -24px rgba(39, 60, 49, 0.45);
+    }
+
+    .eyebrow {
+      letter-spacing: 0.22em;
+    }
+
+    .shimmer {
+      background: linear-gradient(100deg, #e8dfd0 20%, #fbf8f3 40%, #e8dfd0 60%);
+      background-size: 200% 100%;
+      animation: shimmer 1.35s ease-in-out infinite;
+    }
+
+    @keyframes shimmer {
+      0% { background-position: 100% 0; }
+      100% { background-position: -100% 0; }
+    }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    @keyframes fade {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes pop {
+      from { opacity: 0; transform: translateY(28px) scale(0.975); }
+      to { opacity: 1; transform: none; }
+    }
+
+    .rise {
+      animation: rise 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .product-card {
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 28px 60px -28px rgba(39, 60, 49, 0.38);
+    }
+
+    .product-card img {
+      transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .product-card:hover img {
+      transform: scale(1.055);
+    }
+
+    .pill {
+      transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .pill.is-active {
+      background: #2f4a3b;
+      color: #f7f4ef;
+      border-color: #2f4a3b;
+    }
+
+    .pill:not(.is-active):hover {
+      border-color: #6d9379;
+      background: #e1ebe4;
+    }
+
+    #spotlight:not([hidden]) {
+      display: flex;
+    }
+
+    #spotlight[data-open="true"] .spot-backdrop {
+      animation: fade 0.28s ease both;
+    }
+
+    #spotlight[data-open="true"] .spot-panel {
+      animation: pop 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    .star {
+      color: #c4a36a;
+    }
+
+    .star-empty {
+      color: #d4c6b0;
+    }
+
+    input[type="search"]::-webkit-search-cancel-button {
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .focus-ring:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 4px rgba(79, 117, 92, 0.22);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .rise, .product-card, .product-card img, .shimmer, .pill,
+      #spotlight[data-open="true"] .spot-backdrop,
+      #spotlight[data-open="true"] .spot-panel {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+
+    /* Structural fallback if the Tailwind CDN is blocked */
+    #product-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    @media (min-width: 640px) {
+      #product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1024px) {
+      #product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1280px) {
+      #product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    #filter-pills { display: flex; gap: 0.5rem; flex-wrap: nowrap; }
+    #spotlight .spot-panel { display: flex; flex-direction: column; }
+  </style>
+</head>
+<body class="flex min-h-screen flex-col font-sans text-sage-900 antialiased">
+  <div class="grain" aria-hidden="true"></div>
+
+  <a href="#collection" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[80] focus:rounded-full focus:bg-sage-800 focus:px-4 focus:py-2 focus:text-linen-50">
+    Skip to wellness tools
+  </a>
+
+  <div class="relative z-40 border-b border-sage-800/10 bg-sage-800 text-linen-100">
+    <p class="mx-auto flex max-w-frame items-center justify-center gap-2 px-4 py-2 text-center text-[11px] font-medium tracking-wide sm:text-xs">
+      <span class="hidden h-1 w-1 rounded-full bg-linen-200 sm:inline-block" aria-hidden="true"></span>
+      An affiliate edit — we may earn a commission on qualifying AliExpress purchases. Thank you for supporting a small curatorial studio.
+    </p>
+  </div>
+
+  <header id="site-header" class="header-glass sticky top-0 z-50 border-b border-sage-800/10">
+    <div class="mx-auto flex max-w-frame items-center gap-3 px-4 py-3 sm:gap-5 sm:px-6 lg:px-8">
+      <a href="./" class="group flex shrink-0 items-center gap-2.5 focus-ring rounded-2xl" aria-label="NeatSpace Selfcare home">
+        <span class="grid h-10 w-10 place-items-center rounded-2xl bg-sage-800 text-linen-100 shadow-card transition group-hover:bg-sage-700">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3c.3 4.2-1.9 7-5.8 8.3 3.4.5 5.3 2.6 5.8 7.2.5-4.6 2.4-6.7 5.8-7.2C13.9 10 11.7 7.2 12 3Z" fill="currentColor"/>
+            <path d="M12 11.2c.12 1.8-.8 3-2.5 3.6 1.5.2 2.3 1.1 2.5 3.1.2-2 .9-2.9 2.5-3.1-1.7-.6-2.62-1.8-2.5-3.6Z" fill="#c5d6cb"/>
+          </svg>
+        </span>
+        <span class="leading-tight">
+          <span class="block font-display text-xl font-semibold tracking-tight text-sage-800 sm:text-[1.35rem]">NeatSpace</span>
+          <span class="block -mt-0.5 font-display italic text-[11px] tracking-[0.22em] text-sage-600">Selfcare</span>
+        </span>
+      </a>
+
+      <form id="search-form" role="search" class="relative ml-auto hidden min-w-0 flex-1 md:block md:max-w-md lg:max-w-lg">
+        <label class="sr-only" for="live-search">Search wellness tools</label>
+        <svg class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-sage-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5"/>
+          <path d="M16 16.5 20.5 21" stroke-linecap="round"/>
+        </svg>
+        <input id="live-search" type="search" autocomplete="off" placeholder="Search rollers, mats, brushes…" class="focus-ring w-full rounded-full border border-sage-800/10 bg-white/70 py-2.5 pl-10 pr-10 text-sm text-sage-800 placeholder:text-sage-500/70" />
+        <button type="button" id="search-clear" hidden class="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full px-2 py-0.5 text-[11px] font-medium text-sage-600 hover:bg-sage-100">
+          Clear
+        </button>
+      </form>
+
+      <nav id="header-cats" class="ml-2 hidden items-center gap-1 xl:flex" aria-label="Categories"></nav>
+
+      <button type="button" id="search-toggle" class="focus-ring ml-auto grid h-10 w-10 place-items-center rounded-full border border-sage-800/10 bg-white/60 text-sage-700 md:hidden" aria-expanded="false" aria-controls="mobile-search" aria-label="Open search">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5"/>
+          <path d="M16 16.5 20.5 21" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-search" hidden class="border-t border-sage-800/10 px-4 py-3 md:hidden">
+      <label class="sr-only" for="live-search-mobile">Search wellness tools</label>
+      <div class="relative">
+        <svg class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-sage-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5"/>
+          <path d="M16 16.5 20.5 21" stroke-linecap="round"/>
+        </svg>
+        <input id="live-search-mobile" type="search" autocomplete="off" placeholder="Search rollers, mats, brushes…" class="focus-ring w-full rounded-full border border-sage-800/10 bg-white py-2.5 pl-10 pr-4 text-sm text-sage-800 placeholder:text-sage-500/70" />
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="relative isolate min-h-[78vh] overflow-hidden sm:min-h-[86vh]" aria-labelledby="hero-title">
+      <img
+        src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=2000&q=80"
+        alt="Sunlit spa bath with eucalyptus, folded linen towels, and a quiet stone tray of facial tools"
+        class="absolute inset-0 h-full w-full object-cover object-[62%_center]"
+        fetchpriority="high"
+        onerror="this.remove()"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-linen-50 via-linen-50/88 to-sage-900/15 sm:via-linen-50/72 sm:to-transparent"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-linen-50 via-transparent to-linen-50/20"></div>
+
+      <div class="relative mx-auto flex min-h-[78vh] max-w-frame flex-col justify-center px-4 py-20 sm:min-h-[86vh] sm:px-6 lg:px-8">
+        <div class="max-w-xl rise">
+          <p class="eyebrow mb-5 inline-flex items-center gap-3 text-[11px] font-medium uppercase text-sage-600">
+            <span class="h-px w-8 bg-sage-400" aria-hidden="true"></span>
+            Daily rituals, quieter skin
+          </p>
+          <h1 id="hero-title" class="font-display text-[2.65rem] font-medium leading-[0.95] tracking-tight text-sage-900 sm:text-6xl lg:text-[4.25rem]">
+            Nurture Your Body,<br />
+            <em class="font-normal text-sage-700">Elevate Your Routine</em>
+          </h1>
+          <p class="mt-6 max-w-md text-[15px] font-light leading-relaxed text-sage-700 sm:text-base">
+            A serene edit of facial tools, body rituals, and home-spa pieces for modern selfcare enthusiasts who treat rest as a practice — not a performance.
+          </p>
+          <div class="mt-9 flex flex-wrap items-center gap-3">
+            <a href="#collection" class="focus-ring inline-flex items-center gap-2 rounded-full bg-sage-800 px-6 py-3 text-sm font-medium text-linen-50 shadow-card transition hover:bg-sage-700">
+              Explore the collection
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="#ritual" class="focus-ring inline-flex items-center gap-2 rounded-full border border-sage-800/15 bg-white/55 px-5 py-3 text-sm font-medium text-sage-800 backdrop-blur-sm transition hover:border-sage-600/30 hover:bg-white/80">
+              How a ritual works
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ritual" class="relative border-y border-sage-800/10 bg-white/40">
+      <div class="mx-auto grid max-w-frame gap-8 px-4 py-14 sm:px-6 md:grid-cols-3 lg:px-8 lg:py-16">
+        <article class="rise" style="animation-delay: 0.05s">
+          <p class="font-display text-3xl italic text-sage-400">01</p>
+          <h2 class="mt-2 font-display text-2xl text-sage-800">Choose a tool</h2>
+          <p class="mt-2 text-sm font-light leading-relaxed text-sage-600">Filter by ritual — face, body, relief, or atmosphere — or search the edit in real time.</p>
+        </article>
+        <article class="rise" style="animation-delay: 0.12s">
+          <p class="font-display text-3xl italic text-sage-400">02</p>
+          <h2 class="mt-2 font-display text-2xl text-sage-800">Read the ritual</h2>
+          <p class="mt-2 text-sm font-light leading-relaxed text-sage-600">Open any piece for the full story, rating, and a pin-ready deep link you can share.</p>
+        </article>
+        <article class="rise" style="animation-delay: 0.18s">
+          <p class="font-display text-3xl italic text-sage-400">03</p>
+          <h2 class="mt-2 font-display text-2xl text-sage-800">Check the price</h2>
+          <p class="mt-2 text-sm font-light leading-relaxed text-sage-600">We send you to AliExpress to confirm live price and availability. We may earn a small commission.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="collection" class="mx-auto max-w-frame px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <div>
+          <p class="eyebrow text-[11px] font-medium uppercase text-sage-500">The edit</p>
+          <h2 class="mt-2 font-display text-4xl tracking-tight text-sage-900 sm:text-5xl">Wellness tools, quietly chosen</h2>
+          <p id="result-meta" class="mt-3 text-sm font-light text-sage-600">Gathering the collection…</p>
+        </div>
+      </div>
+
+      <div class="mt-8 flex gap-2 overflow-x-auto pb-2 pt-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" id="filter-pills" role="tablist" aria-label="Filter by category"></div>
+
+      <div id="error-state" hidden class="mt-14 rounded-[2rem] border border-sage-800/10 bg-white/70 px-6 py-16 text-center shadow-card">
+        <p class="font-display text-3xl text-sage-800">The cabinet is momentarily closed</p>
+        <p class="mx-auto mt-3 max-w-md text-sm font-light text-sage-600">We couldn’t load the collection. Check your connection and try again — your ritual will wait.</p>
+        <button type="button" id="retry-fetch" class="focus-ring mt-6 rounded-full bg-sage-800 px-5 py-2.5 text-sm font-medium text-linen-50 hover:bg-sage-700">
+          Try again
+        </button>
+      </div>
+
+      <div id="empty-state" hidden class="mt-14 rounded-[2rem] border border-dashed border-sage-800/15 bg-white/40 px-6 py-16 text-center">
+        <svg class="mx-auto h-12 w-12 text-sage-400" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 6c.6 8.4-3.8 14-11.6 16.6 6.8 1 10.6 5.2 11.6 14.2 1-9 4.8-13.2 11.6-14.2C27.8 20 23.4 14.4 24 6Z" fill="currentColor" opacity=".35"/>
+          <path d="M24 18c.3 4.2-1.8 7-5.6 8.2 3.3.5 5.1 2.5 5.6 6.9.5-4.4 2.3-6.4 5.6-6.9C25.8 25 23.7 22.2 24 18Z" fill="currentColor"/>
+        </svg>
+        <p class="mt-4 font-display text-3xl text-sage-800">No tools match that ritual</p>
+        <p id="empty-copy" class="mx-auto mt-2 max-w-md text-sm font-light text-sage-600">Try another word, or return to the full edit.</p>
+        <button type="button" id="reset-filters" class="focus-ring mt-6 rounded-full border border-sage-800/15 bg-white px-5 py-2.5 text-sm font-medium text-sage-800 hover:bg-sage-50">
+          View all wellness tools
+        </button>
+      </div>
+
+      <div id="product-grid" class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="mt-auto border-t border-sage-800/10 bg-sage-900 text-linen-100">
+    <div class="mx-auto grid max-w-frame gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr] lg:px-8">
+      <div>
+        <p class="font-display text-3xl text-linen-50">NeatSpace <em class="font-normal italic text-sage-200">Selfcare</em></p>
+        <p class="mt-3 max-w-sm text-sm font-light leading-relaxed text-sage-200/85">
+          Personal-care tools, skincare accessories, and home wellness — edited for lymphatic flow, softer evenings, and skin that looks like it slept.
+        </p>
+      </div>
+      <div>
+        <p class="eyebrow text-[11px] font-medium uppercase text-sage-300">The cabinet</p>
+        <ul class="mt-3 space-y-2 text-sm text-sage-100/90">
+          <li><a class="hover:text-white" href="#collection" data-jump-cat="All">All wellness tools</a></li>
+          <li><a class="hover:text-white" href="#collection" data-jump-cat="Skincare Tools">Skincare Tools</a></li>
+          <li><a class="hover:text-white" href="#collection" data-jump-cat="Massage & Relief">Massage &amp; Relief</a></li>
+          <li><a class="hover:text-white" href="#collection" data-jump-cat="Home Spa & Body Care">Home Spa &amp; Body Care</a></li>
+          <li><a class="hover:text-white" href="#collection" data-jump-cat="Relaxation Accents">Relaxation Accents</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="eyebrow text-[11px] font-medium uppercase text-sage-300">A note on links</p>
+        <p class="mt-3 text-sm font-light leading-relaxed text-sage-200/85">
+          Prices shown are editorial snapshots and may differ at checkout. Availability, shipping, and returns are handled by AliExpress and the selling store.
+        </p>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="mx-auto max-w-frame px-4 py-6 sm:px-6 lg:px-8">
+        <p class="text-[12px] font-light leading-relaxed text-sage-200/80">
+          <strong class="font-medium text-linen-50">Affiliate disclaimer.</strong>
+          NeatSpace Selfcare is a participant in affiliate marketing programs. We may earn a commission on qualifying purchases made through our curated links.
+        </p>
+        <p class="mt-3 text-[11px] text-sage-300/80">© <span id="year"></span> NeatSpace Selfcare. All product names belong to their respective owners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="spotlight" hidden data-open="false" class="fixed inset-0 z-[60] items-end justify-center p-0 sm:items-center sm:p-6" role="dialog" aria-modal="true" aria-labelledby="spot-title">
+    <div class="spot-backdrop absolute inset-0 bg-sage-900/55 backdrop-blur-sm" data-close-spot></div>
+    <div class="spot-panel relative z-10 flex max-h-[94vh] w-full max-w-4xl flex-col overflow-hidden rounded-t-[1.75rem] bg-linen-50 shadow-lift sm:max-h-[88vh] sm:rounded-[2rem]">
+      <button type="button" id="spot-close" class="focus-ring absolute right-3 top-3 z-20 grid h-10 w-10 place-items-center rounded-full bg-white/90 text-sage-800 shadow-card hover:bg-white" aria-label="Close product">
+        <svg class="h-4 w-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M3 3l10 10M13 3 3 13" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="grid min-h-0 overflow-y-auto md:grid-cols-2">
+        <div class="relative aspect-[4/5] bg-linen-200 md:aspect-auto md:min-h-[32rem]">
+          <img id="spot-image" alt="" class="h-full w-full object-cover" />
+          <span id="spot-featured" hidden class="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-sage-700 shadow-card">Ritual pick</span>
+        </div>
+        <div class="flex flex-col px-6 py-8 sm:px-8">
+          <p id="spot-category" class="eyebrow text-[11px] font-medium uppercase text-sage-500"></p>
+          <h2 id="spot-title" class="mt-2 font-display text-3xl leading-tight text-sage-900 sm:text-4xl"></h2>
+          <div class="mt-3 flex flex-wrap items-center gap-2 text-sm">
+            <span id="spot-stars" class="flex items-center gap-0.5" aria-hidden="true"></span>
+            <span id="spot-rating" class="font-medium text-sage-800"></span>
+            <span id="spot-reviews" class="font-light text-sage-500"></span>
+          </div>
+          <p id="spot-price" class="mt-5 font-display text-4xl text-emerald-800"></p>
+          <p id="spot-desc" class="mt-4 text-sm font-light leading-relaxed text-sage-700"></p>
+
+          <div class="mt-8 flex flex-col gap-3">
+            <a id="spot-affiliate" href="#" target="_blank" rel="nofollow sponsored noopener noreferrer" class="focus-ring inline-flex items-center justify-center gap-2 rounded-full bg-emerald-700 px-5 py-3.5 text-sm font-semibold text-white shadow-card transition hover:bg-teal-600">
+              Check Price &amp; Availability on AliExpress
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" id="spot-related" class="focus-ring inline-flex items-center justify-center gap-2 rounded-full border border-sage-800/15 bg-white px-5 py-3 text-sm font-medium text-sage-800 hover:bg-sage-50">
+              Explore Related Wellness Tools
+            </button>
+            <button type="button" id="spot-copy" class="text-center text-xs font-medium text-sage-500 underline-offset-4 hover:text-sage-700 hover:underline">
+              Copy pin-ready ritual link
+            </button>
+          </div>
+
+          <p class="mt-6 text-[11px] font-light leading-relaxed text-sage-500">
+            Opens AliExpress in a new tab. NeatSpace Selfcare may earn a commission on qualifying purchases.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" hidden role="status" aria-live="polite" class="fixed bottom-5 left-1/2 z-[70] -translate-x-1/2 rounded-full bg-sage-800 px-4 py-2 text-xs font-medium text-linen-50 shadow-lift"></div>
+
+  <script type="application/json" id="catalog-data">
+[
+  {
+    "id": "care-201",
+    "title": "Natural Rose Quartz Facial Roller & Gua Sha Set",
+    "niche": "NeatSpace Selfcare",
+    "category": "Skincare Tools",
+    "price": "$14.99",
+    "rating": "4.9",
+    "reviews_count": 420,
+    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/example_care",
+    "description": "Elevate your daily skincare routine. Promotes lymphatic drainage, reduces facial tension, and enhances skin elasticity with 100% natural rose quartz. Chill the stones, glide outward from the heart of the face, and finish along the jaw and décolletage for a lifted, rested look.",
+    "is_featured": true
+  },
+  {
+    "id": "care-202",
+    "title": "Sage Acupressure Mat & Neck Pillow Ritual Set",
+    "niche": "NeatSpace Selfcare",
+    "category": "Massage & Relief",
+    "price": "$22.50",
+    "rating": "4.7",
+    "reviews_count": 1863,
+    "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/neat_acupressure",
+    "description": "A full-body reset in ten quiet minutes. Thousands of acupressure points invite circulation, ease tight shoulders, and settle a restless nervous system. Use before sleep or after long desk days — the matching neck pillow holds the cervical curve so you can actually let go.",
+    "is_featured": false
+  },
+  {
+    "id": "care-203",
+    "title": "Beechwood Dry Body Brush — Natural Boar Bristle",
+    "niche": "NeatSpace Selfcare",
+    "category": "Home Spa & Body Care",
+    "price": "$9.89",
+    "rating": "4.8",
+    "reviews_count": 974,
+    "image": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=800&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/neat_bodybrush",
+    "description": "Awaken circulation before the shower. Long-handled beechwood and firm natural bristles buff away dullness, support lymphatic movement toward the heart, and leave skin primed for oil or lotion. A two-minute ritual that makes the rest of the day feel considered.",
+    "is_featured": true
+  },
+  {
+    "id": "care-204",
+    "title": "Soft-Mist Ceramic Ultrasonic Aroma Diffuser",
+    "niche": "NeatSpace Selfcare",
+    "category": "Relaxation Accents",
+    "price": "$18.40",
+    "rating": "4.8",
+    "reviews_count": 612,
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/neat_diffuser",
+    "description": "Turn any room into a quieter spa. Ultrasonic mist lifts essential oils without heat, a whisper-quiet motor keeps evenings still, and the warm ceramic vessel looks at home on a nightstand. Add three drops of something resinous or green and dim the rest of the house.",
+    "is_featured": false
+  }
+]
+  </script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
